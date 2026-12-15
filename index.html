@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Café Lounge, Toul Kork</title>
+<link rel="icon" href="images/logo.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="demo" data-t="demo"></p>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><img src="images/logo.jpg" alt="">Café Lounge</a>
+  <nav><a href="index.html" data-t="home" aria-current="page"></a><a href="menu.html" data-t="menuNav" ></a></nav>
+  <button type="button" class="lang" data-t="other"></button>
+</div></header>
+<main>
+  <img class="hero-photo" src="images/garden-main.jpg" alt="The café's gravel garden with wooden tables, a white umbrella and string lights">
+  <div class="wrap">
+    <div class="hero-card">
+      <div>
+        <h1>Café Lounge</h1>
+        <p class="tagline" data-t="tagline"></p>
+        <p><span data-t="open"></span> <span data-v="hours"></span></p>
+        <div class="actions">
+          <a class="btn solid" href="menu.html" data-t="order"></a>
+          <a class="btn" data-link="directions" data-t="directions" target="_blank" rel="noopener"></a>
+        </div>
+      </div>
+      <figure class="morse">
+        <div aria-hidden="true" id="morse"></div>
+        <figcaption data-t="morse"></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section class="wrap split">
+    <div><h2 data-t="gardenTitle"></h2><p data-t="gardenText"></p></div>
+    <img src="images/garden-seats.jpg" alt="Outdoor seats under a white umbrella among flowers and trees" loading="lazy">
+  </section>
+
+  <div class="season" id="season"><div class="wrap">
+    <h2 data-t="seasonTitle"></h2><p data-t="seasonText"></p>
+    <div class="shots">
+      <img src="images/season-1.jpg" alt="Wheelbarrow full of Christmas presents">
+      <img src="images/season-2.jpg" alt="Christmas tree under warm lanterns">
+      <img src="images/season-3.jpg" alt="Old camera and open book on autumn leaves">
+      <img src="images/season-4.jpg" alt="Café Lounge Christmas poster">
+    </div>
+  </div></div>
+
+  <section class="wrap">
+    <div class="rating">
+      <strong><span data-v="rating"></span> ★</strong>
+      <p data-t="ratingText"></p>
+      <a class="btn" data-link="reviews" data-t="readReviews" target="_blank" rel="noopener"></a>
+    </div>
+  </section>
+
+  <section class="wrap visit">
+    <div>
+      <h2 data-t="visit"></h2>
+      <dl>
+        <div><dt data-t="addressLabel"></dt><dd data-t="address"></dd><dd data-v="mapPlace"></dd></div>
+        <div><dt data-t="hoursLabel"></dt><dd data-v="hours"></dd></div>
+        <div><dt data-t="phoneLabel"></dt><dd data-v="phone"></dd></div>
+      </dl>
+      <div class="actions">
+        <a class="btn solid" data-link="call" data-t="call"></a>
+        <a class="btn" data-link="directions" data-t="directions" target="_blank" rel="noopener"></a>
+        <a class="btn" data-link="delivery" data-t="delivery" target="_blank" rel="noopener"></a>
+      </div>
+    </div>
+    <div class="map"><iframe data-link="map" title="Map to Café Lounge" loading="lazy"></iframe></div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <div><h3>Café Lounge</h3><p data-t="address"></p><p data-v="phone"></p></div>
+  <div class="qr"><div class="qr-box" id="qr" hidden></div><div><strong data-t="qrTitle"></strong><p id="qrWait" data-t="qrWait"></p></div></div>
+</div></footer>
+<script src="data.js"></script>
+<script src="qr.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
