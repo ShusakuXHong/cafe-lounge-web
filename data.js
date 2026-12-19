@@ -1,7 +1,7 @@
 /* Everything you may want to change is in this file. */
 window.CAFE = {
   demo: true,        // false = remove the "demo website" strip (only with the owner's permission)
-  orderUrl: "",      // paste the Google Apps Script link here to receive orders on Telegram
+  orderUrl: "",      // https://script.google.com/macros/s/AKfycbx7wVRdS_CdVW9T95VadWvCTnIQkK6mnwqrflxuWLPQ-vuFlc71-iOqio8E6K1I3mJu/exec
   deliveryUrl: "",   // paste a delivery link to show a "Delivery" button
   phone: "085 855 688",
   hours: "07:00 – 19:00",
