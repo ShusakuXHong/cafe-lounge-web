@@ -8,7 +8,7 @@ window.CAFE = {
   mapPlace: "HWH3+32V Phnom Penh",
   rating: "4.4",
   reviewCount: 89,
-  showSeason: true,  // false = hide the seasonal photo section
+  showSeason: false,  // false = hide the seasonal photo section
 
   sugar: ["0%", "25%", "50%", "100%"],
   addons: {
