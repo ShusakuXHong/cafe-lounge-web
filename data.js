@@ -1,7 +1,7 @@
 /* Everything you may want to change is in this file. */
 window.CAFE = {
   demo: true,        // false = remove the "demo website" strip (only with the owner's permission)
-  orderUrl: "https://script.google.com/macros/s/AKfycbxPvKXUU6SAepEbWauz_xlMevJtaUJRviRYOlt3A3QYx8tMQ_rwZiI5h8xIvufvIcOAFA/exec",
+  orderUrl: "https://script.google.com/macros/s/AKfycbx-VjOic9l6eZfw3Z7Gd7zY1KThUlyeapP2PQbS-EK6vifdQMZ0HTsNuqpJTC8ELsn0/exec",
   deliveryUrl: "",   // paste a delivery link to show a "Delivery" button
   phone: "085 855 688",
   hours: "07:00 – 19:00",
